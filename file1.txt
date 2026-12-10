@@ -1,2 +1,6 @@
 ini adalah file 1
+
+perubahan ini dibuat oleh developer A
+
+perubahan ini dibuat oleh developer B
 percobaan
